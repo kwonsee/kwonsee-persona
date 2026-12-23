@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.ruff_cache/
+.pytest_cache/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Next.js / TypeScript / Vercel
+.next/
+next-env.d.ts
+*.tsbuildinfo
+.vercel/
+
+# Logs / local
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# 만세력 CSV (kwonsee 와 동일하게 저장소에 올리지 않는다)
+backend/data/
